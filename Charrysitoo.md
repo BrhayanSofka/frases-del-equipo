@@ -1,0 +1,1 @@
+¡Que Jehová Bendiga y guarde a la humanidad por toda la eternidad! ¡Amén!
